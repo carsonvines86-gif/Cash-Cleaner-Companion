@@ -24,7 +24,6 @@ Mobile-first offline companion app for tracking currency inventory and staged or
 ## Data privacy
 
 The repository contains only the application code. Inventory, customers, order history, and lifetime totals are stored in the browser/PWA's local storage on the device. Exported JSON backups contain tracker data and should not be committed to this public repository.
-
 ## GitHub Pages
 
 After these files are uploaded to the repository:
